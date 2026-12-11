@@ -1,1 +1,5 @@
-Datasets
+Datasets/
+Dataset/
+.venv/
+# Local paper drafting notes
+/Paper additions - results.md
